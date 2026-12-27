@@ -17,4 +17,4 @@ DevOps Expert/Site Reliability Engineer
 Check out my other courses on [LinkedIn Learning](https://www.linkedin.com/learning/instructors/prince-mokut).
 
 [lil-course-url]: https://www.linkedin.com/learning/developing-ci-cd-solutions-with-azure-devops-22123562?dApp=59033956&leis=LAA
-[lil-thumbnail-url]: https://media.licdn.com/dms/image/D560DAQEyONPb0Cg_rg/learning-public-crop_675_1200/0/1680204655176?e=2147483647&v=beta&t=BIzbTXNv8o50rVwJXNGyMqCcQUpXerZW7zoU-Qf55F4
+[lil-thumbnail-url]: https://media.licdn.com/dms/image/v2/D560DAQEyONPb0Cg_rg/learning-public-crop_675_1200/learning-public-crop_675_1200/0/1680204655176?e=2147483647&v=beta&t=yD2ESyqmsN6fzBzSMjnZFYcEO4I2lv0q2kRakWJLA7U
